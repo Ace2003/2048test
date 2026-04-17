@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>2048</h1>
+            <div class="scores">
+                <div class="score-container">
+                    <div class="score-label">分数</div>
+                    <div class="score-value" id="score">0</div>
+                </div>
+                <div class="score-container">
+                    <div class="score-label">最高分</div>
+                    <div class="score-value" id="best-score">0</div>
+                </div>
+            </div>
+        </header>
+        
+        <div class="game-info">
+            <p>使用 <strong>方向键</strong> 或 <strong>WASD</strong> 移动方块，相同数字碰撞时会合并。目标是得到 <strong>2048</strong>！</p>
+            <button id="new-game">新游戏</button>
+        </div>
+        
+        <div class="game-container">
+            <div class="grid-container">
+                <!-- 网格背景单元格 -->
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+            </div>
+            <div class="tile-container" id="tile-container">
+                <!-- 动态生成的方块 -->
+            </div>
+            <div class="game-message" id="game-message">
+                <p id="message-text"></p>
+                <div class="message-buttons">
+                    <button id="continue-button">继续游戏</button>
+                    <button id="try-again-button">再来一局</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <p>控制方式：</p>
+            <div class="arrow-controls">
+                <div class="arrow-row">
+                    <button class="arrow-btn" id="btn-up">↑</button>
+                </div>
+                <div class="arrow-row">
+                    <button class="arrow-btn" id="btn-left">←</button>
+                    <button class="arrow-btn" id="btn-down">↓</button>
+                    <button class="arrow-btn" id="btn-right">→</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
